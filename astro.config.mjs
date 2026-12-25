@@ -11,6 +11,7 @@ export default defineConfig({
 			logo: { src: './src/assets/logo.webp' },
 			sidebar: [
 				{ label: 'Skill System', items: [{ autogenerate: { directory: 'skill-system' } }] },
+				{ label: 'Table Games', items: [{ autogenerate: { directory: 'table-games' } }] },
 			],
 		}),
 	],
